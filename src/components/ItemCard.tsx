@@ -42,7 +42,7 @@ export const ItemCard: React.FC<ItemCardProps> = ({
   const cardScale = Math.max(0.95, 1 - Math.abs(distFromActive) * 0.025);
   const copyOpacity = Math.max(0.8, 1 - Math.abs(distFromActive) * 0.25);
 
-  const defaultWhatsAppMsg = `Hello Selva Sweets (Thirukattupalli), I would like to enquire about ordering "${sweet.title}". Please share availability for pickup or dispatch.`;
+  const defaultWhatsAppMsg = `Hello ${SHOP_INFO.name} (${SHOP_INFO.location}), I would like to enquire about ordering "${sweet.title}". Please share availability for pickup or dispatch.`;
   const whatsAppDirectUrl = SHOP_INFO.whatsappUrl(defaultWhatsAppMsg);
 
   return (
@@ -100,7 +100,7 @@ export const ItemCard: React.FC<ItemCardProps> = ({
         </h2>
         <div className="flex items-center gap-1 text-[11px] text-slate-500 mt-0.5">
           <MapPin className="w-3 h-3 text-sky-600 shrink-0" />
-          <span>Selva Sweets Kitchen, {SHOP_INFO.location}</span>
+          <span>{SHOP_INFO.name} Kitchen, {SHOP_INFO.location}</span>
           <span className="text-slate-300">•</span>
           <span className="text-sky-700 font-bold">{sweet.badge}</span>
         </div>
@@ -131,7 +131,7 @@ export const ItemCard: React.FC<ItemCardProps> = ({
           </p>
         </div>
 
-        {/* Line 3: How it is crafted at Selva Sweets Thirukattupalli */}
+        {/* Line 3: How it is crafted at SK Sweets Thirukattupalli */}
         <div className="flex items-start gap-2">
           <div className="w-4 h-4 rounded-full bg-sky-100 text-sky-700 flex items-center justify-center shrink-0 font-bold text-[9px] mt-0.5">
             3
@@ -160,7 +160,7 @@ export const ItemCard: React.FC<ItemCardProps> = ({
           target="_blank"
           rel="noopener noreferrer"
           className="py-2.5 px-3 rounded-xl font-bold text-xs text-white bg-gradient-to-r from-sky-600 to-blue-700 hover:from-sky-500 hover:to-blue-600 shadow-md shadow-sky-600/20 active:scale-95 transition-all flex items-center justify-center gap-1.5"
-          title={`WhatsApp Selva Sweets: ${SHOP_INFO.phone}`}
+          title={`WhatsApp ${SHOP_INFO.name}: ${SHOP_INFO.phone}`}
         >
           <MessageCircle className="w-3.5 h-3.5" />
           <span>WhatsApp Enquiry</span>
@@ -170,7 +170,7 @@ export const ItemCard: React.FC<ItemCardProps> = ({
         <a
           href={`tel:${SHOP_INFO.phone}`}
           className="py-2.5 px-3 rounded-xl font-bold text-xs text-slate-700 bg-white hover:bg-slate-50 border border-slate-200 active:scale-95 transition-all flex items-center justify-center gap-1.5 shadow-sm"
-          title={`Call Selva Sweets Thirukattupalli: ${SHOP_INFO.phone}`}
+          title={`Call ${SHOP_INFO.name} Thirukattupalli: ${SHOP_INFO.phone}`}
         >
           <Phone className="w-3.5 h-3.5 text-sky-600" />
           <span>Call {SHOP_INFO.phone}</span>

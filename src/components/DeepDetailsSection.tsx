@@ -30,7 +30,7 @@ export const DeepDetailsSection: React.FC<DeepDetailsSectionProps> = ({
 }) => {
   const [activeTab, setActiveTab] = useState<'overview' | 'ingredients' | 'kitchenNote'>('overview');
 
-  const defaultWhatsAppMsg = `Hello Selva Sweets (Thirukattupalli), I am viewing the deep details for "${sweet.title}" and would like to enquire about ordering.`;
+  const defaultWhatsAppMsg = `Hello ${SHOP_INFO.name} (${SHOP_INFO.location}), I am viewing the deep details for "${sweet.title}" and would like to enquire about ordering.`;
   const whatsAppDirectUrl = SHOP_INFO.whatsappUrl(defaultWhatsAppMsg);
 
   return (
@@ -47,7 +47,7 @@ export const DeepDetailsSection: React.FC<DeepDetailsSectionProps> = ({
             {sweet.title} — Deep Craft & Heritage
           </h3>
           <p className="text-xs sm:text-sm text-slate-500">
-            Crafted daily at Selva Sweets kitchen along the Cauvery delta basin, Thirukattupalli.
+            Crafted daily at {SHOP_INFO.name} kitchen along the Cauvery delta basin, Thirukattupalli.
           </p>
         </div>
 
@@ -240,7 +240,7 @@ export const DeepDetailsSection: React.FC<DeepDetailsSectionProps> = ({
           <div className="pt-4 mt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-3">
             <div className="flex items-center gap-2 text-xs text-slate-500">
               <ShieldCheck className="w-4 h-4 text-sky-600" />
-              <span>Prepared in controlled small batches daily at Selva Sweets, Thirukattupalli.</span>
+              <span>Prepared in controlled small batches daily at {SHOP_INFO.name}, Thirukattupalli.</span>
             </div>
 
             <div className="flex items-center gap-2 w-full sm:w-auto">

@@ -36,7 +36,7 @@ export const OrbitArcBackground: React.FC<OrbitArcBackgroundProps> = ({
       <div className="absolute inset-0 z-0">
         <img
           src={SHOP_INFO.platterImage}
-          alt="Selva Sweets Festive Sweet & Savoury Platter"
+          alt={`${SHOP_INFO.name} Festive Sweet & Savoury Platter`}
           className="w-full h-full object-cover object-center scale-105 transition-all duration-500 ease-out"
           style={{
             opacity: photoOpacity,
@@ -52,7 +52,7 @@ export const OrbitArcBackground: React.FC<OrbitArcBackgroundProps> = ({
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.72)_0%,rgba(240,249,255,0.45)_55%,rgba(248,250,252,0.85)_100%)] pointer-events-none" />
       </div>
 
-      {/* 2. OVERLAY "SELVA SWEETS" BRAND WATERMARK & CONTACT LAYER (Reveals softly as user scrolls into sweets) */}
+      {/* 2. OVERLAY "SK SWEETS" BRAND WATERMARK & CONTACT LAYER (Reveals softly as user scrolls into sweets) */}
       <div 
         className="absolute top-16 sm:top-20 left-1/2 -translate-x-1/2 text-center pointer-events-none z-1 w-full max-w-4xl px-4 transition-opacity duration-300"
         style={{

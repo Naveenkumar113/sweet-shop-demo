@@ -8,7 +8,7 @@ interface NavbarProps {
 }
 
 export const Navbar: React.FC<NavbarProps> = ({ activeSweet, isSweetsVisible }) => {
-  const defaultWhatsAppMsg = `Hello Selva Sweets (Thirukattupalli), I would like to enquire about ordering traditional sweets.`;
+  const defaultWhatsAppMsg = `Hello SK Sweets (Thirukattupalli), I would like to enquire about ordering traditional sweets.`;
 
   return (
     <header className="fixed top-0 left-0 right-0 z-40 px-2 sm:px-6 py-2 sm:py-2.5 transition-all duration-300">
@@ -16,8 +16,8 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSweet, isSweetsVisible }) 
         
         {/* Brand identity (Never clips on 360px screens) */}
         <div className="flex items-center gap-1.5 xs:gap-2.5 min-w-0">
-          <div className="w-7 h-7 xs:w-8 xs:h-8 sm:w-9 sm:h-9 rounded-xl bg-gradient-to-br from-sky-500 via-sky-600 to-blue-700 flex items-center justify-center text-white shadow-sm shadow-sky-500/20 font-serif-brand font-bold text-sm xs:text-base shrink-0">
-            S
+          <div className="w-7 h-7 xs:w-8 xs:h-8 sm:w-9 sm:h-9 rounded-xl bg-gradient-to-br from-sky-500 via-sky-600 to-blue-700 flex items-center justify-center text-white shadow-sm shadow-sky-500/20 font-serif-brand font-bold text-xs xs:text-sm shrink-0">
+            SK
           </div>
 
           <div className="min-w-0">
@@ -54,7 +54,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSweet, isSweetsVisible }) 
           <a
             href={`tel:${SHOP_INFO.phone}`}
             className="flex items-center gap-1 px-2 xs:px-2.5 py-1.5 rounded-xl text-xs font-semibold text-slate-700 bg-white hover:bg-slate-50 border border-slate-200 shadow-xs transition-all"
-            title={`Call Selva Sweets: ${SHOP_INFO.phone}`}
+            title={`Call ${SHOP_INFO.name}: ${SHOP_INFO.phone}`}
           >
             <div className="w-4 h-4 rounded-md bg-sky-50 text-sky-600 flex items-center justify-center">
               <Phone className="w-2.5 h-2.5" />

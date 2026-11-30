@@ -1,12 +1,12 @@
-# Selva Sweets — Interactive 3D Showcase & Heritage Detail System (Thirukattupalli)
+# SK Sweets — Interactive 3D Showcase & Heritage Detail System (Thirukattupalli)
 
-A clean, mobile-first responsive React 19 + TypeScript + Tailwind CSS + GSAP (ScrollTrigger) showcase for **Selva Sweets** in **Thirukattupalli** (Phone: **9092347189**), featuring an immediate festive charcuterie platter backdrop, clean overlay typography, 4-line confectionery stories, guaranteed 5-sweet scroll reach, and a lower deep interactive detail panel.
+A clean, mobile-first responsive React 19 + TypeScript + Tailwind CSS + GSAP (ScrollTrigger) showcase for **SK Sweets** in **Thirukattupalli** (Phone: **9092347189**), featuring an immediate festive charcuterie platter backdrop, clean overlay typography, 4-line confectionery stories, guaranteed 5-sweet scroll reach, and a lower deep interactive detail panel.
 
 ---
 
 ## 🌟 Shop & Brand Information
 
-- **Shop**: Selva Sweets (செல்வா ஸ்வீட்ஸ்)
+- **Shop**: SK Sweets (எஸ்.கே. ஸ்வீட்ஸ்)
 - **Location**: Thirukattupalli, Thanjavur District, Tamil Nadu
 - **Contact / Direct Phone**: `9092347189`
 - **Operating Hours**: Open Daily: 7:00 AM – 9:30 PM
@@ -56,7 +56,7 @@ A clean, mobile-first responsive React 19 + TypeScript + Tailwind CSS + GSAP (Sc
 
 1. **Immediate Platter Backdrop & Overlay Branding**:
    - `Indian-desi-charcuterie-board-Piping-Pot-Curry.jpg` displayed on load with a translucent light-blue and white wash overlay.
-   - Large **Selva Sweets** brand header layered above the photo with Thirukattupalli location badge and phone.
+   - Large **SK Sweets** brand header layered above the photo with Thirukattupalli location badge and phone.
 2. **4-Line Sweet Stories**:
    - Distinct 4-line narrative per sweet covering essence, texture/flavor, craft method, and serving moment.
 3. **Guaranteed 5-Sweet Scroll Progression (No 4→5 Bug)**:

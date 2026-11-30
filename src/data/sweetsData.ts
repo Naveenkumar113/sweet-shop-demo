@@ -11,7 +11,7 @@ export interface SweetItem {
   fourLineStory: {
     line1: string; // What it is
     line2: string; // Texture & flavour
-    line3: string; // Craft at Selva Sweets Thirukattupalli
+    line3: string; // Craft at SK Sweets Thirukattupalli
     line4: string; // When it is enjoyed
     what?: string;
     texture?: string;
@@ -60,11 +60,11 @@ export const SWEETS_DATA: SweetItem[] = [
     fourLineStory: {
       line1: 'பசுவின் பசும்பாலில் செய்த பஞ்சு போன்ற மென்மையான ரசகுல்லா உருண்டைகள்.',
       line2: 'நறுமண ஏலக்காய் கலந்த மிதமான சர்க்கரைப் பாகில் ஊறி நாவில் கரையும் சுவை.',
-      line3: 'திருக்காட்டுப்பள்ளி செல்வா ஸ்வீட்ஸ் கைவண்ணத்தில் தினமும் மண்பானையில் தயாராகிறது.',
+      line3: 'திருக்காட்டுப்பள்ளி எஸ்.கே. ஸ்வீட்ஸ் கைவண்ணத்தில் தினமும் மண்பானையில் தயாராகிறது.',
       line4: 'மதிய விருந்துக்குப் பின்னும் குடும்ப நிகழ்வுகளிலும் குளுமையாக ருசிக்க சிறந்தது.'
     },
     overview: 'டெல்டா பசும்பாலில் தினமும் புதிதாக தயாரிக்கப்படும் பாலாடைக்கட்டி (சன்னா) கொண்டு கைவண்ணத்தில் உருட்டப்பட்டு, மண்சட்டியில் குளிர வைக்கப்படும் பாரம்பரிய ரசகுல்லா.',
-    kitchenNote: 'திருக்காட்டுப்பள்ளி செல்வா ஸ்வீட்ஸ் சமையலறையில் பாரம்பரிய மண்பானையில் இயற்கை மணத்துடன் பதப்படுத்தப்படுகிறது.',
+    kitchenNote: 'திருக்காட்டுப்பள்ளி எஸ்.கே. ஸ்வீட்ஸ் சமையலறையில் பாரம்பரிய மண்பானையில் இயற்கை மணத்துடன் பதப்படுத்தப்படுகிறது.',
     ingredients: [
       { name: 'பசும்பால் சன்னா (பாலாடைக்கட்டி)', benefit: 'பஞ்சு போன்ற மென்மையும் தூய பால் சத்தும் நிறைந்தது' },
       { name: 'பச்சை ஏலக்காய் இழை', benefit: 'இயற்கையான மணமும் இதமான நறுமணமும் தரும்' },
@@ -140,7 +140,7 @@ export const SWEETS_DATA: SweetItem[] = [
     customerReview: {
       author: 'ரேவதி முருகேசன்',
       location: 'தெற்கு பஜார், திருக்காட்டுப்பள்ளி',
-      comment: 'தொழிற்சாலை சோன்பப்டி போலன்றி, செல்வா ஸ்வீட்ஸ் சோன்பப்டியில் தூய நெய் மணம் அலாதியானது. ஒவ்வொரு இழையையும் ரசிக்கலாம்.'
+      comment: 'தொழிற்சாலை சோன்பப்டி போலன்றி, எஸ்.கே. ஸ்வீட்ஸ் சோன்பப்டியில் தூய நெய் மணம் அலாதியானது. ஒவ்வொரு இழையையும் ரசிக்கலாம்.'
     },
     image: '/images/delicious-homemade-soan-papadi-served-white-bowl-indian-sweet-snack-halwa-rustic-background-closeup-image-131634530.webp',
     accent: {
@@ -213,7 +213,7 @@ export const SWEETS_DATA: SweetItem[] = [
     id: 'thirukattupalli-house-special-en',
     index: 3,
     title: 'Thirukattupalli House Special',
-    tamilTitle: 'செல்வா ஸ்பெஷல் லட்டு',
+    tamilTitle: 'எஸ்.கே. ஸ்பெஷல் லட்டு',
     displayTitle: ['Thirukattupalli', 'House Special'],
     subtitle: 'Freshly made daily signature sweet in small batches',
     badge: 'Signature House Specialty',
@@ -225,8 +225,8 @@ export const SWEETS_DATA: SweetItem[] = [
       line3: 'Dropped through perforated brass sieves and warm-rolled with pan-roasted cashews.',
       line4: 'Cherished across delta towns for temple offerings, pooja ceremonies, and gifting.'
     },
-    overview: 'Selva Sweets’ most celebrated master creation. Each radiant golden confection contains thousands of translucent boondi pearls bound with hot cardamom syrup, pan-roasted cashews, and sacred pachai karpooram.',
-    kitchenNote: 'Flagship specialty of Selva Sweets, made by dropping batter into hot ghee and simmering with sacred temple aroma.',
+    overview: 'SK Sweets’ most celebrated master creation. Each radiant golden confection contains thousands of translucent boondi pearls bound with hot cardamom syrup, pan-roasted cashews, and sacred pachai karpooram.',
+    kitchenNote: 'Flagship specialty of SK Sweets, made by dropping batter into hot ghee and simmering with sacred temple aroma.',
     ingredients: [
       { name: 'Fine Micro Boondi Pearls', benefit: 'Extra-fine pearls for luxurious silky bite' },
       { name: 'Madurai Saffron Infused Nectar', benefit: 'Deep golden shimmer and lingering fragrance' },
@@ -236,7 +236,7 @@ export const SWEETS_DATA: SweetItem[] = [
     highlights: [
       'Famous across Thanjavur & Trichy delta regions',
       'Melts in mouth with juicy boondi pearl bursts',
-      'Packed in Selva Sweets signature gift box',
+      'Packed in SK Sweets signature gift box',
       'Perfect for temple offerings and VIP gifting'
     ],
     tasteProfile: {
@@ -248,7 +248,7 @@ export const SWEETS_DATA: SweetItem[] = [
     customerReview: {
       author: 'Anandhi Rangarajan',
       location: 'Agraharam, Thirukattupalli',
-      comment: 'Selva Sweets has that divine temple fragrance of pachai karpooram and pure ghee. No celebration at our home is complete without this!'
+      comment: 'SK Sweets has that divine temple fragrance of pachai karpooram and pure ghee. No celebration at our home is complete without this!'
     },
     image: '/images/81GuMlpBu6L._AC_UF350,350_QL80_.jpg',
     accent: {
@@ -318,8 +318,8 @@ export const SWEETS_DATA: SweetItem[] = [
 ];
 
 export const SHOP_INFO = {
-  name: 'Selva Sweets',
-  tamilName: 'செல்வா ஸ்வீட்ஸ்',
+  name: 'SK Sweets',
+  tamilName: 'எஸ்.கே. ஸ்வீட்ஸ்',
   location: 'Thirukattupalli, Thanjavur District',
   phone: '9092347189',
   formattedPhone: '+91 90923 47189',

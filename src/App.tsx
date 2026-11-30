@@ -253,7 +253,7 @@ export function App() {
           ref={showcaseViewportRef}
           className="relative w-full h-[100dvh] overflow-hidden flex flex-col justify-between pt-14 sm:pt-16 pb-2 sm:pb-3"
         >
-          {/* Dynamic Platter Backdrop + Morphing Orbit Arc + Selva Sweets Overlay Text */}
+          {/* Dynamic Platter Backdrop + Morphing Orbit Arc + SK Sweets Overlay Text */}
           <OrbitArcBackground
             activeSweet={activeSweet}
             activeIndex={activeIndex}
@@ -261,7 +261,7 @@ export function App() {
             onSelectIndex={goToIndex}
           />
 
-          {/* INTRO HERO: Prominent Selva Sweets greeting on initial load; smoothly fades out on scroll */}
+          {/* INTRO HERO: Prominent SK Sweets greeting on initial load; smoothly fades out on scroll */}
           <IntroHero
             onStartExploring={() => goToIndex(0)}
             scrollProgress={scrollProgress}

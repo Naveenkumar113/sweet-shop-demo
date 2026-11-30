@@ -79,11 +79,11 @@ export const IntroHero: React.FC<IntroHeroProps> = ({ onStartExploring, scrollPr
           <span>Call {SHOP_INFO.phone}</span>
         </a>
         <a
-          href={SHOP_INFO.whatsappUrl('Hello Selva Sweets (Thirukattupalli), I would like to enquire about your traditional sweets.')}
+          href={SHOP_INFO.whatsappUrl(`Hello ${SHOP_INFO.name} (${SHOP_INFO.location}), I would like to enquire about your traditional sweets.`)}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white/95 hover:bg-white text-sky-900 border border-sky-300 font-bold text-xs shadow-sm transition-all hover:scale-105 active:scale-95"
-          title="Chat with Selva Sweets on WhatsApp"
+          title={`Chat with ${SHOP_INFO.name} on WhatsApp`}
         >
           <MessageCircle className="w-3.5 h-3.5 text-sky-600" />
           <span>WhatsApp Enquiry</span>
